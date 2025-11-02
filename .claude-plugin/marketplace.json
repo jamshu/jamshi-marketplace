@@ -1,0 +1,30 @@
+{
+"name": "jamshi-marketplace",
+"owner": {
+"name": "Jamshid"
+},
+"plugins": [
+{
+  "name": "odoo-pwa-generator",
+  "source": "./plugins/odoo-pwa-generator",
+  "description": "Generate offline-first Progressive Web Apps with Odoo Studio backend integration. Supports SvelteKit, React, and Vue with smart caching, IndexedDB storage, and automatic sync",
+  "version": "1.0.0",
+  "author": {
+    "name": "Jamshid K",
+    "email": "jamshu.mkd@gmail.com"
+},
+  "category": "development" 
+},
+{
+      "name": "odoo-dev",
+      "description": "Comprehensive feature development workflow with specialized agents for codebase exploration, architecture design, and quality review",
+      "version": "1.0.0",
+      "author": {
+        "name": "Jamshid K",
+        "email": "jamshu.mkd@gmail.com"
+      },
+      "source": "./plugins/odoo-dev",
+      "category": "development"
+    }
+]
+}
